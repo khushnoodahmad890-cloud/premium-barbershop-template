@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Play, Eye, X, ChevronLeft, ChevronRight, Image as ImageIcon } from 'lucide-react';
+import { Eye, X, ChevronLeft, ChevronRight, Image as ImageIcon } from 'lucide-react';
 import { GALLERY_DATA } from '../data/mockData';
 
 export default function Gallery() {

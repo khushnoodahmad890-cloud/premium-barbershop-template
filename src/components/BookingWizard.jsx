@@ -2,15 +2,10 @@ import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
   X,
-  Scissors,
   User,
-  Calendar as CalendarIcon,
-  Clock,
   Check,
   ChevronRight,
   ChevronLeft,
-  Info,
-  DollarSign,
   Ticket
 } from 'lucide-react';
 import { SERVICES_CATEGORIES, SERVICES_DATA, BARBERS_DATA } from '../data/mockData';
@@ -30,24 +25,22 @@ export default function BookingWizard({ isOpen, onClose, initialService, initial
   const [isConfirmed, setIsConfirmed] = useState(false);
   const [ticketNumber, setTicketNumber] = useState('');
 
-  // Auto pre-select if triggered from specific CTA
+  // Auto pre-select service/barber when the wizard is opened from a specific CTA
   useEffect(() => {
-    if (initialService) {
-      setSelectedServices([initialService]);
-      setStep(2); // Jump directly to Barber selection if service is pre-chosen
-    }
-  }, [initialService]);
+    if (!isOpen) return;
 
-  useEffect(() => {
-    if (initialBarber) {
-      setSelectedBarber(initialBarber);
-      if (selectedServices.length > 0) {
-        setStep(3); // Jump to date/time if both are pre-chosen
-      } else {
-        setStep(1); // Choose service first
-      }
+    const preSelectedServices = initialService ? [initialService] : [];
+    setSelectedServices(preSelectedServices);
+    setSelectedBarber(initialBarber || null);
+
+    if (initialBarber && preSelectedServices.length > 0) {
+      setStep(3); // Both pre-chosen: jump to date/time
+    } else if (initialService) {
+      setStep(2); // Service pre-chosen: jump to barber selection
+    } else {
+      setStep(1); // Nothing pre-chosen (or only a barber): start from services
     }
-  }, [initialBarber, initialService]);
+  }, [isOpen, initialService, initialBarber]);
 
   // Generate next 14 days dynamically
   const getCalendarDays = () => {

@@ -240,6 +240,10 @@ export default function Contact() {
               <p className="text-xs text-luxury-muted mb-6">
                 Looking to host a private wedding grooming party or have business questions? Send us a quick letter.
               </p>
+              <div className="flex items-center gap-1.5 text-[10px] text-luxury-muted uppercase tracking-widest font-sans font-semibold mb-6 -mt-2">
+                <ShieldCheck className="w-3.5 h-3.5 text-gold-400" />
+                <span>Your details are kept private and never shared</span>
+              </div>
 
               <form onSubmit={handleFormSubmit} className="flex flex-col gap-4">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">

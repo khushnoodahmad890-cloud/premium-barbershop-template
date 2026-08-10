@@ -77,7 +77,7 @@ export default function Hero({ onBookClick }) {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 1, delay: 0.8 }}
-          className="grid grid-cols-1 md:grid-cols-3 gap-8 w-full max-w-4xl border-t border-luxury-border/60 pt-10"
+          className="grid grid-cols-2 md:grid-cols-4 gap-8 w-full max-w-5xl border-t border-luxury-border/60 pt-10"
         >
           <div className="flex flex-col items-center">
             <div className="flex gap-1 mb-2">
@@ -104,6 +104,14 @@ export default function Hero({ onBookClick }) {
             <span className="text-white font-serif text-lg font-bold">Premium Products</span>
             <span className="text-xs text-luxury-muted mt-1 uppercase tracking-widest">
               Using Only Top-Shelf Apothecary
+            </span>
+          </div>
+
+          <div className="flex flex-col items-center">
+            <MapPin className="w-6 h-6 text-gold-400 mb-2" />
+            <span className="text-white font-serif text-lg font-bold">Downtown Studio</span>
+            <span className="text-xs text-luxury-muted mt-1 uppercase tracking-widest">
+              Easy Access, Complimentary Valet
             </span>
           </div>
         </motion.div>

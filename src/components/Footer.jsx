@@ -78,6 +78,10 @@ export default function Footer({ onBookClick }) {
               >
                 Book An Appointment →
               </button>
+              <div className="flex items-center gap-1.5 text-[10px] text-luxury-muted mt-2 uppercase tracking-widest font-sans font-semibold">
+                <Shield className="w-3.5 h-3.5 text-gold-400" />
+                <span>Licensed &amp; Insured Master Barbers</span>
+              </div>
             </div>
           </div>
 

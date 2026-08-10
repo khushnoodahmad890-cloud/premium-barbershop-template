@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Star, Shield, Award, Calendar } from 'lucide-react';
+import { Star, Award, Calendar } from 'lucide-react';
 import { BARBERS_DATA } from '../data/mockData';
 
 export default function Team({ onSelectBarber }) {

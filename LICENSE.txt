@@ -1,0 +1,42 @@
+PREMIUM BARBERSHOP TEMPLATE — COMMERCIAL LICENSE
+
+Copyright (c) 2026 Khushnood Ahmad
+
+This template is licensed for use by the original purchaser.
+
+PERMITTED USE
+
+The purchaser may:
+
+- Use the template for personal or commercial projects.
+- Modify, customize, and adapt the source code.
+- Use the template to create websites for clients.
+- Deploy customized versions for clients or businesses.
+- Replace text, images, branding, colors, services, pricing, and other content.
+- Combine the template with other code or assets in a larger website project.
+
+RESTRICTIONS
+
+The purchaser may NOT:
+
+- Resell, redistribute, or sublicense the template source code as a standalone product.
+- Upload or distribute the original template to GitHub, GitLab, Bitbucket, or similar public repositories.
+- Share the template files with people who have not purchased a license.
+- Create a competing template or marketplace product substantially based on this template and sell it as a standalone template.
+- Claim the original template source code as their own work.
+
+CLIENT PROJECTS
+
+The purchaser may use the template to build websites for clients.
+
+The completed client website may be delivered to the client as part of the contracted website project. The client receives rights to use the customized website, but does not receive rights to redistribute or resell the original template source code.
+
+SUPPORT
+
+This license does not guarantee ongoing technical support, updates, maintenance, hosting, or customization services unless explicitly stated in the product listing.
+
+DISCLAIMER
+
+The template is provided "as is" without warranties of any kind. The purchaser is responsible for reviewing and replacing all demo content, images, contact information, business information, and third-party assets before deploying the website commercially.
+
+By purchasing or using this template, you agree to the terms of this license.
